@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+build/
+dist/
+*.egg-info/
+.filemind/
+*.db
+node_modules/
+.git/
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
