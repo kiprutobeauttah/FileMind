@@ -1,6 +1,6 @@
 # FileMind AI
 # Database and cache
-~/.filemind/
+.filemind/
 *.db
 *.sqlite
 

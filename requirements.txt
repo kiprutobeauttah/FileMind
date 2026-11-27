@@ -6,6 +6,7 @@ numpy>=1.21.0
 python-magic>=0.4.0; platform_system != "Windows"
 python-magic-bin>=0.4.14; platform_system == "Windows"
 tqdm>=4.64.0
+setuptools>=77.0.0
 
 # Optional: for faster image hashing
 # ImageHash is optional, agent works without it using PIL
